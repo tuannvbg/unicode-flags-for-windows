@@ -31,11 +31,11 @@ Display of newer emojis (16.0, 17.0, 18.0 🫫...) depends on the font package y
 👉 **Latest font with full Emoji 18.0 support built by me** — see the **Releases** section of this repository:
 - ✅ **Noto Color Emoji 18.0 2D** — stable, recommended for daily use ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — fixes incorrect China flag 🇨🇳 (resolves issue #3)
-- ✅ **Noto Color Emoji 18.0 3D** — **NOW LIVE!** Ready for Windows 10/11 & Honor MagicOS in **[tuannvbg/universal-emoji-forge](https://github.com)** 🎉
+- ✅ **Noto Color Emoji 18.0 3D** — **NOW LIVE!** Ready for Windows 10/11 & Honor MagicOS in **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
 
 > 🚀 **NEW GENERATION UPGRADES AVAILABLE (THE 3D EMOJI TRILOGY)!**
 > * **Gen 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Pure `COLRv1 + CBDT` with all **262 Flags + Unicode 18.0 + 3,136 Multi-Skin ZWJ Sequences**, Apple-style Ultra HD 8-Strike & Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **Gen 3 — Cross-Vendor Restoration & Optical Upgrader (Noto 3D U18+ / Apple / OneUI):** Full `sbix ➔ 109px CBDT` converter, Apple `morx ➔ GSUB` translator, Unicode 18.0+ optical upgrader & rootless `.hwt` packager → **[tuannvbg/universal-emoji-forge](https://github.com)** | 🌐 **[Live Showcase](https://github.io)**
+> * **Gen 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Full `sbix ➔ 109px CBDT` converter, Apple `morx ➔ GSUB` translator, Unicode 18.0+ optical upgrader & rootless `.hwt` packager → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge))**
 
 
 🙌 Credits: Thanks to @Chasmical, @jjjuk and the community for valuable foundations.
@@ -303,11 +303,12 @@ Không cần chờ cập nhật từ Microsoft. Không giải pháp nửa vời.
 - ✨ **Hỗ trợ mới Unicode 18.0**: 🫫🫝🫌🛙🪋🪌🪍🫹🫺 (bao gồm tất cả biến thể màu da)
 - 🎨 **Noto Color Emoji 18.0 — Phiên bản 2D**: gọn nhẹ, ổn định, khuyến nghị dùng hàng ngày ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — sửa lỗi cờ Trung Quốc 🇨🇳 (giải quyết issue #3)
-- ✅ **Noto Color Emoji 18.0 3D** — **ĐÃ RA MẮT!** Sẵn sàng cho Windows 10/11 & Honor MagicOS tại **[tuannvbg/universal-emoji-forge](https://github.com)** 🎉
-  > 🚀 **ĐÃ RA MẮT THẾ HỆ NÂNG CẤP MỚI!**  
-> Bạn muốn trải nghiệm **Emoji Fluent 3D của Windows 11 + Trọn bộ 262 Quốc Kỳ + Full Unicode 18.0 + 3.136 Chuỗi ZWJ Đa Tông Da** (chỉ **13.59 MB** với kiến trúc lai `COLRv1 + CBDT` tinh gọn, kèm bản Ultra HD 8 độ phân giải & theme Honor MagicOS `.hwt`)?  
-> 👉 **Khám phá ngay dự án kế nhiệm:** **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[4-Language Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **Thế hệ 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Bộ chuyển đổi `sbix ➔ 109px CBDT`, trình dịch Apple `morx ➔ GSUB`, nâng cấp quang học Unicode 18.0+ & đóng gói `.hwt` không cần root → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Trang chủ](https://tuannvbg.github.io/universal-emoji-forge)**
+- ✅ **Noto Color Emoji 18.0 3D** — **ĐÃ RA MẮT!** Sẵn sàng cho Windows 10/11 & Honor MagicOS tại **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
+
+> 🚀 **ĐÃ RA MẮT CÁC THẾ HỆ NÂNG CẤP MỚI (BỘ BA HỆ SINH THÁI EMOJI 3D)!**
+> * **Thế hệ 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Thuần `COLRv1 + CBDT` với đủ **262 Quốc Kỳ + Unicode 18.0 + 3.136 Chuỗi ZWJ Đa Tông Da**, bản Ultra HD 8 độ phân giải chuẩn Apple & theme Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Trang Trình Diễn](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
+> * **Thế hệ 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Bộ chuyển đổi `sbix ➔ 109px CBDT`, trình dịch Apple `morx ➔ GSUB`, nâng cấp quang học Unicode 18.0+ & đóng gói `.hwt` không cần root → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Trang Trình Diễn](https://github.io)**
+
 
 > 📸 **Xem trước bên dưới — emoji sẽ hiển thị đúng chỉ trên các thiết bị đã hỗ trợ Unicode 17.0 & 18.0.** Nếu bạn thấy ô vuông trống □, hệ thống của bạn cần cài gói font từ kho mã này.
 
@@ -514,12 +515,12 @@ Windows 10 和 11 原生无法完整显示 Unicode 标准国旗表情符号（�
 - ⭐ **全面支持 Unicode 17.0**：🫪🫯🫈🧑‍🩰🫍🛘🪊🪎
 - ✨ **全新支持 Unicode 18.0**：🫫🫝🫌🛙🪋🪌🪍🫹🫺（含所有肤色变体）
 - 🎨 **Noto 彩色表情 18.0 — 2D 版**：轻量稳定，推荐日常使用 ⭐
-- ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — 修复错误的中国国旗 🇨🇳（解决 issue #3）
-- ⏳ **Noto 3D 版**：更生动立体的样式，开发中，敬请期待！
-> 📸 **下方预览 — 表情符号仅在已支持 Unicode 17.0 和 18.0 的设备上才能正确显示。** 如果您看到空白方框 □，说明您的系统需要安装本仓库提供的字体包。
-> 🚀 **全新一代 3D 混合版现已正式发布！**  
-> 想要体验 **Windows 11 Fluent 3D 表情 + 全部 262 面国旗 + 完整 Unicode 18.0 + 3,136 个多肤色 ZWJ 序列**（纯净 `COLRv1 + CBDT` 混合架构仅需 **13.59 MB**，另附仿 Apple 超清 8 级分辨率与荣耀 MagicOS `.hwt` 主题）？  
-> 👉 **立即访问全新升级仓库：** **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[4-Language Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
+- ✅ **Noto Color Emoji 18.0 3D** — **现已正式发布！** 完美适配 Windows 10/11 与荣耀 MagicOS，立即前往 **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 获取 🎉
+
+> 🚀 **全新一代 3D 升级版现已推出（3D 表情生态三部曲）！**
+> * **第二代 — Windows 11 Fluent 3D Hybrid Engine（`13.59 MB`）：** 纯净 `COLRv1 + CBDT` 架构，囊括 **262 面旗帜 + 完整 Unicode 18.0 + 3,136 个多肤色 ZWJ 序列**、仿 Apple 超清 8 级分辨率及荣耀 MagicOS `.hwt` 主题 → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[在线演示](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
+> * **第三代 — Universal Studio Forge（Noto 3D U18+ / Apple / OneUI）：** 完整 `sbix ➔ 109px CBDT` 转换器、Apple `morx ➔ GSUB` 转译器、Unicode 18.0+ 光学升级及免 Root `.hwt` 打包器 → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[在线演示](https://github.io)**
+
 
 ![Unicode 17.0 & 18.0 预览](screenshots/U17.U18.Noto.Screenshot_2026-11-14_165615.png)
 
@@ -724,10 +725,12 @@ Windows 10 и 11 изначально не поддерживают полноц
 - ✨ **Новинка: поддержка Unicode 18.0**: 🫫🫝🫌🛙🪋🪌🪍🫹🫺 (включая все варианты оттенков кожи)
 - 🎨 **Noto Color Emoji 18.0 — версия 2D**: легковесная, стабильная, рекомендуется для повседневного использования ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — исправляет неверный флаг Китая 🇨🇳 (решает issue #3)
-- ⏳ **Noto 3D** — объёмные эмодзи, в разработке, скоро появятся!
-> 🚀 **ДОСТУПНО НОВОЕ ПОКОЛЕНИЕ ПРОЕКТА!**  
-> Нужны **3D-эмодзи Windows 11 Fluent + Все 262 флага + Полный Unicode 18.0 + 3 136 ZWJ-последовательностей** (всего **13.59 МБ** на чистом гибридном движке `COLRv1 + CBDT`, а также версия Ultra HD 8-Strike и тема Honor MagicOS `.hwt`)?  
-> 👉 **Переходите в наш новый репозиторий:** **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[4-Language Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
+- ✅ **Noto Color Emoji 18.0 3D** — **УЖЕ ВЫШЛА!** Готова для Windows 10/11 и Honor MagicOS в **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
+
+> 🚀 **ДОСТУПНЫ ОБНОВЛЕНИЯ НОВОГО ПОКОЛЕНИЯ (ТРИЛОГИЯ 3D-ЭМОДЗИ)!**
+> * **2-е поколение — Windows 11 Fluent 3D Hybrid Engine (`13.59 МБ`):** Чистый `COLRv1 + CBDT`, все **262 флага + полный Unicode 18.0 + 3 136 ZWJ-последовательностей с оттенками кожи**, Ultra HD 8-Strike в стиле Apple и тема `.hwt` для Honor MagicOS → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Онлайн-превью](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
+> * **3-е поколение — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Конвертер `sbix ➔ 109px CBDT`, транслятор Apple `morx ➔ GSUB`, оптический апгрейд до Unicode 18.0+ и сборщик `.hwt` без Root → **[tuannvbg/universal-emoji-forge](tuannvbg/universal-emoji-forge)** | 🌐 **[Онлайн-превью](https://tuannvbg.github.io/universal-emoji-forge)**
+
 
 > 📸 **Предпросмотр ниже — эмодзи отображаются корректно только на устройствах с поддержкой Unicode 17.0 и 18.0.** Если видны пустые квадраты □ — установите шрифт из этого репозитория.
 
