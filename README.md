@@ -307,7 +307,7 @@ Không cần chờ cập nhật từ Microsoft. Không giải pháp nửa vời.
 
 > 🚀 **ĐÃ RA MẮT CÁC THẾ HỆ NÂNG CẤP MỚI (BỘ BA HỆ SINH THÁI EMOJI 3D)!**
 > * **Thế hệ 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Thuần `COLRv1 + CBDT` với đủ **262 Quốc Kỳ + Unicode 18.0 + 3.136 Chuỗi ZWJ Đa Tông Da**, bản Ultra HD 8 độ phân giải chuẩn Apple & theme Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Trang Trình Diễn](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **Thế hệ 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Bộ chuyển đổi `sbix ➔ 109px CBDT`, trình dịch Apple `morx ➔ GSUB`, nâng cấp quang học Unicode 18.0+ & đóng gói `.hwt` không cần root → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Trang Trình Diễn](https://github.io)**
+> * **Thế hệ 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Bộ chuyển đổi `sbix ➔ 109px CBDT`, trình dịch Apple `morx ➔ GSUB`, nâng cấp quang học Unicode 18.0+ & đóng gói `.hwt` không cần root → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge))**
 
 
 > 📸 **Xem trước bên dưới — emoji sẽ hiển thị đúng chỉ trên các thiết bị đã hỗ trợ Unicode 17.0 & 18.0.** Nếu bạn thấy ô vuông trống □, hệ thống của bạn cần cài gói font từ kho mã này.
@@ -519,7 +519,7 @@ Windows 10 和 11 原生无法完整显示 Unicode 标准国旗表情符号（�
 
 > 🚀 **全新一代 3D 升级版现已推出（3D 表情生态三部曲）！**
 > * **第二代 — Windows 11 Fluent 3D Hybrid Engine（`13.59 MB`）：** 纯净 `COLRv1 + CBDT` 架构，囊括 **262 面旗帜 + 完整 Unicode 18.0 + 3,136 个多肤色 ZWJ 序列**、仿 Apple 超清 8 级分辨率及荣耀 MagicOS `.hwt` 主题 → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[在线演示](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **第三代 — Universal Studio Forge（Noto 3D U18+ / Apple / OneUI）：** 完整 `sbix ➔ 109px CBDT` 转换器、Apple `morx ➔ GSUB` 转译器、Unicode 18.0+ 光学升级及免 Root `.hwt` 打包器 → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[在线演示](https://github.io)**
+> * **第三代 — Universal Studio Forge（Noto 3D U18+ / Apple / OneUI）：** 完整 `sbix ➔ 109px CBDT` 转换器、Apple `morx ➔ GSUB` 转译器、Unicode 18.0+ 光学升级及免 Root `.hwt` 打包器 → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge))**
 
 
 ![Unicode 17.0 & 18.0 预览](screenshots/U17.U18.Noto.Screenshot_2026-11-14_165615.png)
@@ -729,7 +729,7 @@ Windows 10 и 11 изначально не поддерживают полноц
 
 > 🚀 **ДОСТУПНЫ ОБНОВЛЕНИЯ НОВОГО ПОКОЛЕНИЯ (ТРИЛОГИЯ 3D-ЭМОДЗИ)!**
 > * **2-е поколение — Windows 11 Fluent 3D Hybrid Engine (`13.59 МБ`):** Чистый `COLRv1 + CBDT`, все **262 флага + полный Unicode 18.0 + 3 136 ZWJ-последовательностей с оттенками кожи**, Ultra HD 8-Strike в стиле Apple и тема `.hwt` для Honor MagicOS → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Онлайн-превью](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **3-е поколение — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Конвертер `sbix ➔ 109px CBDT`, транслятор Apple `morx ➔ GSUB`, оптический апгрейд до Unicode 18.0+ и сборщик `.hwt` без Root → **[tuannvbg/universal-emoji-forge](tuannvbg/universal-emoji-forge)** | 🌐 **[Онлайн-превью](https://tuannvbg.github.io/universal-emoji-forge)**
+> * **3-е поколение — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Конвертер `sbix ➔ 109px CBDT`, транслятор Apple `morx ➔ GSUB`, оптический апгрейд до Unicode 18.0+ и сборщик `.hwt` без Root → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge))**
 
 
 > 📸 **Предпросмотр ниже — эмодзи отображаются корректно только на устройствах с поддержкой Unicode 17.0 и 18.0.** Если видны пустые квадраты □ — установите шрифт из этого репозитория.
