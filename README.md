@@ -32,6 +32,8 @@ Display of newer emojis (16.0, 17.0, 18.0 🫫...) depends on the font package y
 - ✅ **Noto Color Emoji 18.0 2D** — stable, recommended for daily use ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — fixes incorrect China flag 🇨🇳 (resolves issue #3)
 - ✅ **Noto Color Emoji 18.0 3D** — **NOW LIVE!** Ready for Windows 10/11 & Honor MagicOS in **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
+- ✅ **flag-emoji-for-windows-pro v2.0.0 — Typographic Precision Edition** — **PASS 100% typographic**, native Fluent 3D `COLRv1 + CBDT` hybrid engine with 262 flags & Unicode 18.0 support: **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro/releases/tag/v2.0.0)** 🏆
+
 
 > 🚀 **NEW GENERATION UPGRADES AVAILABLE (THE 3D EMOJI TRILOGY)!**
 > * **Gen 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Pure `COLRv1 + CBDT` with all **262 Flags + Unicode 18.0 + 3,136 Multi-Skin ZWJ Sequences**, Apple-style Ultra HD 8-Strike & Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
@@ -298,12 +300,14 @@ Không cần chờ cập nhật từ Microsoft. Không giải pháp nửa vời.
 
 ## 🌟 Tin mới: Unicode 18.0 & Noto Color Emoji Phiên bản 2D
 
-### ✨ Cập nhật — Tháng 11 năm 2026
+### ✨ Cập nhật — Tháng 12 năm 2026
 - ⭐ **Hỗ trợ đầy đủ Unicode 17.0**: 🫪🫯🫈🧑‍🩰🫍🛘🪊🪎
 - ✨ **Hỗ trợ mới Unicode 18.0**: 🫫🫝🫌🛙🪋🪌🪍🫹🫺 (bao gồm tất cả biến thể màu da)
 - 🎨 **Noto Color Emoji 18.0 — Phiên bản 2D**: gọn nhẹ, ổn định, khuyến nghị dùng hàng ngày ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — sửa lỗi cờ Trung Quốc 🇨🇳 (giải quyết issue #3)
 - ✅ **Noto Color Emoji 18.0 3D** — **ĐÃ RA MẮT!** Sẵn sàng cho Windows 10/11 & Honor MagicOS tại **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
+- 🏆 **flag‑emoji‑for‑windows‑pro v2.0.0 — Typographic Precision Edition** — **PASS 100%** về chuẩn typographic, động cơ lai Fluent 3D `COLRv1 + CBDT` gốc với 262 cờ & hỗ trợ Unicode 18.0: **[tuannvbg/flag‑emoji‑for‑windows‑pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro/releases/tag/v2.0.0)**
+
 
 > 🚀 **ĐÃ RA MẮT CÁC THẾ HỆ NÂNG CẤP MỚI (BỘ BA HỆ SINH THÁI EMOJI 3D)!**
 > * **Thế hệ 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Thuần `COLRv1 + CBDT` với đủ **262 Quốc Kỳ + Unicode 18.0 + 3.136 Chuỗi ZWJ Đa Tông Da**, bản Ultra HD 8 độ phân giải chuẩn Apple & theme Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Trang Trình Diễn](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
@@ -511,11 +515,13 @@ Windows 10 和 11 原生无法完整显示 Unicode 标准国旗表情符号（�
 
 ## 🌟 新特性：Unicode 18.0 与 Noto 彩色表情 2D 版
 
-### ✨ 2026 年 11 月更新
+### ✨ 2026 年 12 月更新
 - ⭐ **全面支持 Unicode 17.0**：🫪🫯🫈🧑‍🩰🫍🛘🪊🪎
 - ✨ **全新支持 Unicode 18.0**：🫫🫝🫌🛙🪋🪌🪍🫹🫺（含所有肤色变体）
 - 🎨 **Noto 彩色表情 18.0 — 2D 版**：轻量稳定，推荐日常使用 ⭐
 - ✅ **Noto Color Emoji 18.0 3D** — **现已正式发布！** 完美适配 Windows 10/11 与荣耀 MagicOS，立即前往 **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 获取 🎉
+- 🏆 **flag‑emoji‑for‑windows‑pro v2.0.0 — 排版精密版** — **排版精度 100% 通过**，原生 Fluent 3D `COLRv1 + CBDT` 混合引擎，包含 262 面国旗并完整支持 Unicode 18.0：**[tuannvbg/flag‑emoji‑for‑windows‑pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro/releases/tag/v2.0.0)**
+
 
 > 🚀 **全新一代 3D 升级版现已推出（3D 表情生态三部曲）！**
 > * **第二代 — Windows 11 Fluent 3D Hybrid Engine（`13.59 MB`）：** 纯净 `COLRv1 + CBDT` 架构，囊括 **262 面旗帜 + 完整 Unicode 18.0 + 3,136 个多肤色 ZWJ 序列**、仿 Apple 超清 8 级分辨率及荣耀 MagicOS `.hwt` 主题 → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[在线演示](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
@@ -720,12 +726,14 @@ Windows 10 и 11 изначально не поддерживают полноц
 
 ## 🌟 Новое: Unicode 18.0 и Noto Color Emoji, версия 2D
 
-### ✨ Обновление — Ноябрь 2026
+### ✨ Обновление — Декабрь 2026
 - ⭐ **Полная поддержка Unicode 17.0**: 🫪🫯🫈🧑‍🩰🫍🛘🪊🪎
 - ✨ **Новинка: поддержка Unicode 18.0**: 🫫🫝🫌🛙🪋🪌🪍🫹🫺 (включая все варианты оттенков кожи)
 - 🎨 **Noto Color Emoji 18.0 — версия 2D**: легковесная, стабильная, рекомендуется для повседневного использования ⭐
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — исправляет неверный флаг Китая 🇨🇳 (решает issue #3)
 - ✅ **Noto Color Emoji 18.0 3D** — **УЖЕ ВЫШЛА!** Готова для Windows 10/11 и Honor MagicOS в **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
+- 🏆 **flag‑emoji‑for‑windows‑pro v2.0.0 — Издание типографской точности** — **100% пройдено по типографским метрикам**, гибридный движок Fluent 3D `COLRv1 + CBDT`, 262 флага и полная поддержка Unicode 18.0: **[tuannvbg/flag‑emoji‑for‑windows‑pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro/releases/tag/v2.0.0)**
+
 
 > 🚀 **ДОСТУПНЫ ОБНОВЛЕНИЯ НОВОГО ПОКОЛЕНИЯ (ТРИЛОГИЯ 3D-ЭМОДЗИ)!**
 > * **2-е поколение — Windows 11 Fluent 3D Hybrid Engine (`13.59 МБ`):** Чистый `COLRv1 + CBDT`, все **262 флага + полный Unicode 18.0 + 3 136 ZWJ-последовательностей с оттенками кожи**, Ultra HD 8-Strike в стиле Apple и тема `.hwt` для Honor MagicOS → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Онлайн-превью](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
