@@ -33,12 +33,11 @@ Display of newer emojis (16.0, 17.0, 18.0 🫫...) depends on the font package y
 - ✅ **seguiemj_1_33_mod_CN_fixed.ttf** — fixes incorrect China flag 🇨🇳 (resolves issue #3)
 - ✅ **Noto Color Emoji 18.0 3D** — **NOW LIVE!** Ready for Windows 10/11 & Honor MagicOS in **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** 🎉
 - ✅ **flag-emoji-for-windows-pro v2.0.0 — Typographic Precision Edition** — **PASS 100% typographic**, native Fluent 3D `COLRv1 + CBDT` hybrid engine with 262 flags & Unicode 18.0 support: **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro/releases/tag/v2.0.0)** 🏆
-
+- ⌨️ **TKey — Vietnamese Keyboard for Android**: Disable auto EN/VN switch permanently, VNI + Telex, notes, clipboard, developer row → **[tuannvbg/TKey](https://github.com/tuannvbg/TKey)** 🇻🇳
 
 > 🚀 **NEW GENERATION UPGRADES AVAILABLE (THE 3D EMOJI TRILOGY)!**
 > * **Gen 2 — Windows 11 Fluent 3D Hybrid Engine (`13.59 MB`):** Pure `COLRv1 + CBDT` with all **262 Flags + Unicode 18.0 + 3,136 Multi-Skin ZWJ Sequences**, Apple-style Ultra HD 8-Strike & Honor MagicOS `.hwt` → **[tuannvbg/flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/flag-emoji-for-windows-pro)**
-> * **Gen 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Full `sbix ➔ 109px CBDT` converter, Apple `morx ➔ GSUB` translator, Unicode 18.0+ optical upgrader & rootless `.hwt` packager → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge))**
-
+> * **Gen 3 — Universal Studio Forge (Noto 3D U18+ / Apple / OneUI):** Full `sbix ➔ 109px CBDT` converter, Apple `morx ➔ GSUB` translator, Unicode 18.0+ optical upgrader & rootless `.hwt` packager → **[tuannvbg/universal-emoji-forge](https://github.com/tuannvbg/universal-emoji-forge)** | 🌐 **[Live Showcase](https://tuannvbg.github.io/universal-emoji-forge)**
 
 🙌 Credits: Thanks to @Chasmical, @jjjuk and the community for valuable foundations.
 
